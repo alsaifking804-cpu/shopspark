@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopSpark – Products</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;--card:#ffffff;--ink:#0f172a;--muted:#6b7280;--brand:#0d6efd;--brand-2:#0b5ed7;--ring:#c7d2fe;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+    a{color:inherit}
+    header{position:sticky;top:0;background:var(--card);border-bottom:1px solid #e5e7eb;z-index:50}
+    .wrap{max-width:1140px;margin:0 auto;padding:1rem}
+    .nav{display:flex;align-items:center;gap:1rem}
+    .brand{font-weight:800;letter-spacing:.2px}
+    .spacer{flex:1}
+    .btn{display:inline-block;padding:.6rem 1rem;border-radius:.8rem;border:1px solid #d1d5db;background:var(--card);text-decoration:none}
+    .btn-primary{background:var(--brand);border-color:var(--brand);color:#fff}
+    .btn-primary:hover{background:var(--brand-2)}
+
+    /* toolbar */
+    .toolbar{display:flex;gap:.75rem;flex-wrap:wrap;margin:1rem 0}
+    .input{width:min(520px,100%);border:1px solid #d1d5db;border-radius:.8rem;padding:.65rem .85rem}
+    .select{border:1px solid #d1d5db;border-radius:.8rem;padding:.65rem .85rem;background:#fff}
+
+    /* grid */
+    .grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:1rem}
+    @media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+    @media (min-width:1200px){.grid{grid-template-columns:repeat(4,1fr)}}
+
+    .card{background:var(--card);border:1px solid #e5e7eb;border-radius:1rem;overflow:hidden;display:flex;flex-direction:column}
+    .thumb{aspect-ratio:4/3;background:#e5e7eb;display:block;width:100%;object-fit:cover}
+    .p-16{padding:1rem}
+    .title{font-weight:600;margin:0 0 .25rem;font-size:1rem}
+    .muted{color:var(--muted);font-size:.9rem}
+    .price-row{display:flex;align-items:center;justify-content:space-between;margin-top:.75rem}
+    .price{font-weight:800}
+    .badge{display:inline-block;font-size:.8rem;background:#eef2ff;color:#3730a3;border-radius:999px;padding:.2rem .55rem}
+
+    footer{border-top:1px solid #e5e7eb;margin-top:2rem;background:var(--card)}
+    .footer-wrap{max-width:1140px;margin:0 auto;padding:1rem;display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:.95rem}
+
+    /* focus states */
+    .input:focus,.select:focus,.btn:focus{outline:none;box-shadow:0 0 0 4px var(--ring)}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="wrap nav">
+      <div class="brand">ShopSpark</div>
+      <a class="btn" href="C:\Users\V Solutions\Desktop/logn.html">Login</a>
+      <a class="btn" href="cart.html">Cart</a>
+      <a class="btn" href="order.html">Checkout</a>
+      <div class="spacer"></div>
+      <a class="btn btn-primary" href="#products">Browse Products</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 style="margin:1rem 0 .25rem">Products</h1>
+    <p class="muted" style="margin:0 0 1rem">Static HTML catalogue page (no JavaScript). Use it with your login, cart, and order pages.</p>
+
+    <!-- Toolbar (non-functional placeholders in pure HTML) -->
+    <div class="toolbar">
+      <input class="input" type="search" placeholder="Search products… (static demo)" aria-label="Search products" />
+      <select class="select" aria-label="Filter by category">
+        <option>All categories</option>
+        <option>Apparel</option>
+        <option>Footwear</option>
+        <option>Accessories</option>
+        <option>Electronics</option>
+      </select>
+      <select class="select" aria-label="Sort">
+        <option>Sort: Featured</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Rating</option>
+      </select>
+    </div>
+
+    <!-- Products Grid -->
+    <section id="products" class="grid">
+      <!-- Product Card 1 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/tee/600/450" alt="Classic Tee" />
+        <div class="p-16">
+          <h3 class="title">Classic Tee</h3>
+          <div class="muted">Apparel</div>
+          <div class="price-row">
+            <span class="price">2224.99</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 2 -->
+      <article class="card">
+        <img class="shoes" src="" />
+        <div class="p-16">
+          <h3 class="title">Everyday Sneakers</h3>
+          <div class="muted">Footwear</div>
+          <div class="price-row">
+            <span class="price">$69.00</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 3 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/bag/600/450" alt="Minimal Backpack" />
+        <div class="p-16">
+          <h3 class="title">Minimal Backpack</h3>
+          <div class="muted">Bags</div>
+          <div class="price-row">
+            <span class="price">54.50</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 4 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/buds/600/450" alt="Wireless Earbuds" />
+        <div class="p-16">
+          <h3 class="title">Wireless Earbuds</h3>
+          <div class="muted">Electronics</div>
+          <div class="price-row">
+            <span class="price">89.99</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 5 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/hoodie/600/450" alt="Cozy Hoodie" />
+        <div class="p-16">
+          <h3 class="title">Cozy Hoodie</h3>
+          <div class="muted">Apparel</div>
+          <div class="price-row">
+            <span class="price">39.99</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 6 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/watch/600/450" alt="Sports Watch" />
+        <div class="p-16">
+          <h3 class="title">Sports Watch</h3>
+          <div class="muted">Accessories</div>
+          <div class="price-row">
+            <span class="price">1129.99</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 7 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/bottle/600/450" alt="Travel Bottle" />
+        <div class="p-16">
+          <h3 class="title">Travel Bottle</h3>
+          <div class="muted">Accessories</div>
+          <div class="price-row">
+            <span class="price">819.99</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product Card 8 -->
+      <article class="card">
+        <img class="thumb" src="https://picsum.photos/seed/runners/600/450" alt="Trail Runners" />
+        <div class="p-16">
+          <h3 class="title">Trail Runners</h3>
+          <div class="muted">Footwear</div>
+          <div class="price-row">
+            <span class="price">$92.00</span>
+            <a class="btn" href="cart.html">Add to cart</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div>© <span id="y"></span> ShopSpark</div>
+      <div>
+        <a class="btn" href="order-details.html">Order Display</a>
+        <a class="btn" href="thankyou.html">Thank You</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- tiny progressive enhancement: year only (safe without JS too) -->
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
